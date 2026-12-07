@@ -10,29 +10,29 @@ I build AI tools and web apps on the side, from idea to live product.
 
 ## 🚀 Live products
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[RateMyCompany](https://ratemycompany-nu.vercel.app)** | Real employee survey data on Canadian workplaces. Job seekers see how a company actually works before they apply. | Next.js · Postgres |
-| **[VolleyMaps](https://volleymaps.vercel.app)** · [code](https://github.com/nimobenne/volleymaps) | Find pickup volleyball in Toronto: beach, grass and indoor games, city drop-ins and RSVPs on one map. | Next.js · Neon · MapLibre |
-| **[WidgetAI](https://github.com/nimobenne/widgetai)** | A site assistant any website adds with one line. Answers only from that site's own pages, cites its sources and has a hard cost cap. Live on my portfolio. | TypeScript · Next.js · OpenAI API |
-| **[NewsDigest](https://newsdigest-woad.vercel.app)** | Collects the day's news on a timer, removes repeats and writes a short summary of what's left. | Python · Vercel Cron |
+| Project | What it does | Built with | Links |
+|---|---|---|---|
+| **RateMyCompany** | Real employee survey data on Canadian workplaces. Job seekers see how a company actually works before they apply. | Next.js · Postgres | [Live](https://ratemycompany-nu.vercel.app) |
+| **VolleyMaps** | Find pickup volleyball in Toronto: beach, grass and indoor games, city drop-ins and RSVPs on one map. | Next.js · Neon · MapLibre | [Live](https://volleymaps.vercel.app) · [Code](https://github.com/nimobenne/volleymaps) |
+| **WidgetAI** | A site assistant any website adds with one line. Answers only from that site's own pages, cites its sources and has a hard cost cap. Live on my portfolio. | TypeScript · Next.js · OpenAI API | [Live](https://chat-bot-widget-two.vercel.app) · [Code](https://github.com/nimobenne/widgetai) |
+| **NewsDigest** | Collects the day's news on a timer, removes repeats and writes a short summary of what's left. | Python · Vercel Cron | [Live](https://newsdigest-woad.vercel.app) |
 
 ## 💼 Client work
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[Next Step Selection](https://nextstepselection.com)** | Website and lead tool for a youth volleyball recruiting service. | Next.js · Postgres |
-| **Autoclipper** | Turns long videos into captioned vertical shorts and posts them on a schedule. Runs every day. Private repo. | Python · ffmpeg |
-| **[Build-Readiness Dashboard](https://github.com/nimobenne/inventree-build-readiness)** | Sits on top of InvenTree and answers one question for the build floor: which kits can ship today, and which part is holding up the rest. | Python · Flask · Docker |
+| Project | What it does | Built with | Links |
+|---|---|---|---|
+| **Next Step Selection** | Website and lead tool for a youth volleyball recruiting service. | Next.js · Postgres | [Live](https://nextstepselection.com) |
+| **Autoclipper** | Turns long videos into captioned vertical shorts and posts them on a schedule. Runs every day. | Python · ffmpeg | Private |
+| **Build-Readiness Dashboard** | Sits on top of InvenTree and answers one question for the build floor: which kits can ship today, and which part is holding up the rest. | Python · Flask · Docker | [Code](https://github.com/nimobenne/inventree-build-readiness) |
 
 ## 🛠️ Tools and experiments
 
-| Project | What it does |
-|---|---|
-| **[Lead Automation Pipeline](https://github.com/nimobenne/portfolio/tree/main/lead-automation-pipeline)** | Researches a lead, checks the fit and drafts a message in their language. A person approves every send. |
-| **[Self-Hosted RAG Knowledgebase](https://github.com/nimobenne/portfolio/tree/main/kb-rag-knowledgebase)** | Private knowledge base on a machine with no GPU, using Ollama and AnythingLLM. |
-| **[Technical Documentation System](https://github.com/nimobenne/portfolio/tree/main/technical-documentation-system)** | Print-ready, on-brand document template used for 8 hardware guides. |
-| **[claudeSync](https://github.com/nimobenne/claudeSync)** | One repo, every machine, same Claude setup. |
+| Project | What it does | Links |
+|---|---|---|
+| **Lead Automation Pipeline** | Researches a lead, checks the fit and drafts a message in their language. A person approves every send. | [Write-up](https://github.com/nimobenne/portfolio/tree/main/lead-automation-pipeline) |
+| **Self-Hosted RAG Knowledgebase** | Private knowledge base on a machine with no GPU, using Ollama and AnythingLLM. | [Write-up](https://github.com/nimobenne/portfolio/tree/main/kb-rag-knowledgebase) |
+| **Technical Documentation System** | Print-ready, on-brand document template used for 8 hardware guides. | [Write-up](https://github.com/nimobenne/portfolio/tree/main/technical-documentation-system) |
+| **claudeSync** | One repo, every machine, same Claude setup. | [Code](https://github.com/nimobenne/claudeSync) |
 
 ---
 
