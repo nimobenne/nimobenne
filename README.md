@@ -31,7 +31,7 @@ I build AI tools and web apps on the side, from idea to live product.
 |---|---|---|
 | **Lead Automation Pipeline** | Researches a lead, checks the fit and drafts a message in their language. A person approves every send. | [Writeup](https://github.com/nimobenne/portfolio/tree/main/lead-automation-pipeline) |
 | **Self-Hosted RAG Knowledgebase** | Private, self-hosted knowledge base that answers questions with sources. Runs on Ollama on a machine with no GPU. | [Writeup](https://github.com/nimobenne/portfolio/tree/main/kb-rag-knowledgebase) |
-| **Technical Documentation System** | Print-ready, on-brand template used for a full set of hardware repair guides. | [Writeup](https://github.com/nimobenne/portfolio/tree/main/technical-documentation-system) |
+| **Technical Documentation System** | Print-ready, on-brand template used for a full set of hardware service guides. | [Writeup](https://github.com/nimobenne/portfolio/tree/main/technical-documentation-system) |
 | **Satellite Cybersecurity Testbed** | A ground copy of a satellite's command system on one edge node, built from open-source parts, that detects a real command-replay attack. | [Whitepaper](https://github.com/nimobenne/portfolio/tree/main/satellite-cybersecurity-testbed) |
 
 ---
