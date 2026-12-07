@@ -30,8 +30,8 @@ I build AI tools and web apps on the side, from idea to live product.
 | Project | What it does | Links |
 |---|---|---|
 | **Lead Automation Pipeline** | Researches a lead, checks the fit and drafts a message in their language. A person approves every send. | [Writeup](https://github.com/nimobenne/portfolio/tree/main/lead-automation-pipeline) |
-| **Self-Hosted RAG Knowledgebase** | Private knowledge base on a machine with no GPU, using Ollama and AnythingLLM. | [Writeup](https://github.com/nimobenne/portfolio/tree/main/kb-rag-knowledgebase) |
-| **Technical Documentation System** | Print-ready, on-brand document template used for 8 hardware guides. | [Writeup](https://github.com/nimobenne/portfolio/tree/main/technical-documentation-system) |
+| **Self-Hosted RAG Knowledgebase** | Private, self-hosted knowledge base the team can ask questions. Runs on Ollama on a machine with no GPU. | [Writeup](https://github.com/nimobenne/portfolio/tree/main/kb-rag-knowledgebase) |
+| **Technical Documentation System** | Print-ready, on-brand template used for a full set of hardware repair guides. | [Writeup](https://github.com/nimobenne/portfolio/tree/main/technical-documentation-system) |
 | **claudeSync** | One repo, every machine, same Claude setup. | [Code](https://github.com/nimobenne/claudeSync) |
 
 ---
