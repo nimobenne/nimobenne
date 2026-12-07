@@ -1,30 +1,41 @@
-# Nimo Benne
+# Hi, I'm Nimo 👋
 
-Technical sales specialist in Toronto. CS background, native Dutch and German. Builds AI-assisted workflows and side projects.
+Technical sales specialist in Toronto. Former pro volleyball player with a computer science degree. Native Dutch, fluent German.
+
+I build AI tools and web apps on the side, from idea to live product.
+
+[Portfolio](https://nimobenne.github.io) · [LinkedIn](https://www.linkedin.com/in/nimobenne) · nimobenne@gmail.com
 
 ---
 
-## Projects
+## 🚀 Live products
 
-**[Swipefy](https://swipefy-psi.vercel.app)**: Social playlist competition platform. Daily music game with leaderboard, nominations, and admin dashboard. Live.
+| Project | What it does | Built with |
+|---|---|---|
+| **[RateMyCompany](https://ratemycompany-nu.vercel.app)** | Real employee survey data on Canadian workplaces. Job seekers see how a company actually works before they apply. | Next.js · Postgres |
+| **[VolleyMaps](https://volleymaps.vercel.app)** · [code](https://github.com/nimobenne/volleymaps) | Find pickup volleyball in Toronto: beach, grass and indoor games, city drop-ins and RSVPs on one map. | Next.js · Neon · MapLibre |
+| **[WidgetAI](https://github.com/nimobenne/widgetai)** | A site assistant any website adds with one line. Answers only from that site's own pages, cites its sources and has a hard cost cap. Live on my portfolio. | TypeScript · Next.js · OpenAI API |
+| **[NewsDigest](https://newsdigest-woad.vercel.app)** | Collects the day's news on a timer, removes repeats and writes a short summary of what's left. | Python · Vercel Cron |
 
-**[claudeSync](https://github.com/nimobenne/claudeSync)**: Open source template to sync your AI development setup across every machine you use.
+## 💼 Client work
 
-**[WidgetAI](https://github.com/nimobenne/chatBotWidget)**: AI booking assistant for barbershops. Connects to WhatsApp and Google Calendar to handle bookings 24/7.
+| Project | What it does | Built with |
+|---|---|---|
+| **[Next Step Selection](https://nextstepselection.com)** | Website and lead tool for a youth volleyball recruiting service. | Next.js · Postgres |
+| **Autoclipper** | Turns long videos into captioned vertical shorts and posts them on a schedule. Runs every day. Private repo. | Python · ffmpeg |
+| **[Build-Readiness Dashboard](https://github.com/nimobenne/inventree-build-readiness)** | Sits on top of InvenTree and answers one question for the build floor: which kits can ship today, and which part is holding up the rest. | Python · Flask · Docker |
 
-**[VolleyMaps](https://github.com/nimobenne/volleymaps)**: Volleyball pickup game finder with interactive map and live game feed.
+## 🛠️ Tools and experiments
 
-**[chatBotAI](https://github.com/nimobenne/chatBotAI)**: Browser-based AI customer support chatbot with human escalation and conversation history.
+| Project | What it does |
+|---|---|
+| **[Lead Automation Pipeline](https://github.com/nimobenne/portfolio/tree/main/lead-automation-pipeline)** | Researches a lead, checks the fit and drafts a message in their language. A person approves every send. |
+| **[Self-Hosted RAG Knowledgebase](https://github.com/nimobenne/portfolio/tree/main/kb-rag-knowledgebase)** | Private knowledge base on a machine with no GPU, using Ollama and AnythingLLM. |
+| **[Technical Documentation System](https://github.com/nimobenne/portfolio/tree/main/technical-documentation-system)** | Print-ready, on-brand document template used for 8 hardware guides. |
+| **[claudeSync](https://github.com/nimobenne/claudeSync)** | One repo, every machine, same Claude setup. |
 
 ---
 
 ## Stack
 
-Next.js · TypeScript · Python · Supabase · Vercel
-
----
-
-## Contact
-
-nimobenne@gmail.com
-[LinkedIn](https://www.linkedin.com/in/nimobenne) | [Portfolio](https://nimobenne.github.io)
+Next.js · TypeScript · Python · Postgres (Neon) · Vercel · Claude and OpenAI APIs · ffmpeg · Docker
